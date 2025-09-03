@@ -6,7 +6,7 @@ import Information from "./Furniture/Information";
 import Products from "./Furniture/Products";
 import Contact from "./Furniture/Contact";
 import Gallery from "./Furniture/Gallery";
-import Prop1 from "./src/components/AddToCart/Prop1";
+
 import Cart from "./Furniture/Cart";
 
 function TheFurniture() {
@@ -15,7 +15,7 @@ function TheFurniture() {
         <Route path="/" element={<Navsec/>}>
         <Route index element={<Home/>}/>
         <Route path="/home" element={<Home/>}/>
-        <Route path="service" element={<Prop1/>}/>
+        <Route path="service" element={<Service/>}/>
         <Route path="Information" element={<Information/>}/>
         <Route path="Products" element={<Products/>}/>
         <Route path="Gallery" element={<Gallery/>}/>
